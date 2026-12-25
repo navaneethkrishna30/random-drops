@@ -7,6 +7,11 @@
   "authors": [
     "Nav"
   ],
+  "contact": {
+    "homepage": "https://github.com/navaneethkrishna30/random-drops",
+    "sources": "https://github.com/navaneethkrishna30/random-drops",
+    "issues": "https://github.com/navaneethkrishna30/random-drops/issues"
+  },
   "license": "MIT",
   "environment": "*",
   "entrypoints": {

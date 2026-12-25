@@ -7,7 +7,7 @@ group = 'dev.randomdrops'
 base { archivesName = 'random-drops' }
 
 repositories {
-    // Challenge Core, built from its own project. It is packed into this mod's jar.
+    // Panic's Challenges Core, built from its own project. It is packed into this mod's jar.
     maven {
         url = file("libs")
         content { includeGroup "dev.challengecore" }
@@ -15,7 +15,7 @@ repositories {
 }
 
 dependencies {
-    implementation include("dev.challengecore:challenge-core:1.1.0")
+    implementation include("dev.challengecore:challenge-core:1.1.1")
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
